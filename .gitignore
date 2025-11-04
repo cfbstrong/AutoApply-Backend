@@ -1,0 +1,61 @@
+# Node.js 模块
+node_modules/
+.npm/
+
+# 日志文件
+*.log
+
+# 编译输出
+dist/
+build/
+out/
+
+# 测试文件
+coverage/
+
+# 环境配置文件
+.env
+.env.*
+.env.local
+.env.development
+.env.test
+.env.production
+
+# 临时文件
+*.tmp
+
+# 编辑器和 IDE 文件
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 依赖锁文件
+yarn.lock
+package-lock.json
+
+# 上传文件
+uploads/
+assets/
+public/uploads/
+
+# 日志和缓存文件
+logs/
+cache/
+
+# 临时和备份文件
+*.bak
+*.tmp
+*.old
+
+# Docker 相关文件
+.dockerignore
+Dockerfile
+docker-compose.yml
+
+# 其他
+npm-debug.log
+yarn-debug.log
+yarn-error.log
