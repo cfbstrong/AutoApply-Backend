@@ -41,11 +41,11 @@ app.post("/parse-resume", upload.single("resume"), (req, res) => {
   sendFileToAI(resumeFile.path, fields)
     .then((result) => {
       // 删除临时上传的文件
-      // fs.unlink(resumeFile.path, (err) => {
-      //   if (err) {
-      //     console.error("Failed to delete uploaded file", err);
-      //   }
-      // });
+      fs.unlink(resumeFile.path, (err) => {
+        if (err) {
+          console.error("Failed to delete uploaded file", err);
+        }
+      });
 
       console.log(result);
       // 将解析结果返回给前端
